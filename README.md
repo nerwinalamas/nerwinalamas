@@ -7,8 +7,8 @@
 - 🌱 Continuously learning and improving as a full stack developer
 - 🏠 Currently living in Cainta, Rizal
 - 📫 How to reach me **nerwinalamas@gmail.com**
-- 💼 View my **[web portfolio](https://nerwinalamas.pages.dev/)**
+- 💼 View my [**web portfolio**](https://nerwinalamas.pages.dev/)
 - 👀 Open to full stack developer opportunities
 
 ### Languages and Tools
-[![My Skills](https://skillicons.dev/icons?i=html,css,js,ts,react,vite,redux,next,nodejs,express,prisma,mongodb,mysql,supabase,tailwind,bootstrap,git,github,postman,vscode,pnpm,shadcn,radix,vitest)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=html,css,js,ts,react,vite,redux,next,nodejs,express,prisma,mongodb,mysql,supabase,tailwind,bootstrap,git,github,postman,vscode,vitest)](https://skillicons.dev)
